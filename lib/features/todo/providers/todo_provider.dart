@@ -10,7 +10,6 @@ class TodoNotifier extends StateNotifier<List<Todo>> {
 
   static const _storageKey = 'todos';
 
-  // ---------- Persistence (optional) ----------
   Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
     final raw = prefs.getString(_storageKey);
@@ -29,14 +28,13 @@ class TodoNotifier extends StateNotifier<List<Todo>> {
     );
   }
 
-  // ---------- Operations ----------
   void addTodo(String title, String description) {
     final newTodo = Todo(
       id: DateTime.now().microsecondsSinceEpoch.toString(),
       title: title,
       description: description,
     );
-    state = [newTodo, ...state]; // NEW ITEMS AT TOP
+    state = [newTodo, ...state]; 
     _save();
   }
 

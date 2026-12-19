@@ -1,17 +1,21 @@
 # to_do_app
 
-A new Flutter project.
+## Features
 
-## Getting Started
+- View all to-do items on the Home screen
+- Create a to-do with **Title** (required) and **Description** (optional)
+- New items appear at the **top** of the list
+- Mark items as **completed** (title shown with strikethrough)
+- Tap an item to open a **Details** screen showing the full title and description
+- **Optional:** Edit existing items
+- **Optional:** Persist data across app reloads using `shared_preferences`
 
-This project is a starting point for a Flutter application.
+AI Usage: 
+I used an AI assistant (Deepseek) during this assignment. It was used to:
+-Help scaffold the project structure and boilerplate (GoRouter routes,
+Riverpod provider setup).
+-Review and debug code, and explain Flutter/Riverpod concepts when I was
+unsure.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Justification: The AI was used as a learning tool — to
+explain concepts, review my code, and speed up development. I read,and understood every line of code, and I can explain and modify it. 
